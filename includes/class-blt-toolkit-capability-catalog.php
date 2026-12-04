@@ -557,6 +557,7 @@ class BLT_Toolkit_Capability_Catalog {
 			'blt_delete_roles'        => __( 'Delete and merge roles', 'blt-toolkit' ),
 			'blt_reset_roles'         => __( 'Reset, restore and import roles', 'blt-toolkit' ),
 			'blt_view_toolkit_log'    => __( 'View and export BLT Toolkit activity', 'blt-toolkit' ),
+			'blt_edit_media'          => __( 'Edit the details of any media item', 'blt-toolkit' ),
 		);
 	}
 

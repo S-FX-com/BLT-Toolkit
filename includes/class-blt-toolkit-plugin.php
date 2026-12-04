@@ -111,6 +111,11 @@ class BLT_Toolkit_Plugin {
 		BLT_Toolkit_Isolation_Core::register();
 		BLT_Toolkit_Readonly::register();
 
+		// - Media details (alt text, titles, captions) for roles without
+		//   Posts access: one map_meta_cap closure that returns at once
+		//   outside edit_post, and only widens access for blt_edit_media.
+		BLT_Toolkit_Media::register();
+
 		// - Privacy (SPEC 14.5: the log's exporter and eraser, the policy
 		//   text with SW-24's cookies) and the Site Health tests (GEN-1,
 		//   RS-33, SEC-14, LOG-3, the tables). Hooks only, and only where

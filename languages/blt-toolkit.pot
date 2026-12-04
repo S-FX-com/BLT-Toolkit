@@ -2,9 +2,9 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: BLT Toolkit 0.1.0\n"
+"Project-Id-Version: BLT Toolkit 0.1.1\n"
 "Report-Msgid-Bugs-To: https://github.com/S-FX-com/BLT-Toolkit/issues\n"
-"POT-Creation-Date: 2026-10-22 17:20+0000\n"
+"POT-Creation-Date: 2026-12-04 23:01+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -33,13 +33,13 @@ msgstr ""
 #: admin/class-blt-toolkit-admin.php:826
 #: admin/class-blt-toolkit-admin.php:837
 #: admin/views/header.php:23
-#: includes/class-blt-toolkit-capability-catalog.php:684
-#: includes/class-blt-toolkit-capability-catalog.php:708
-#: includes/class-blt-toolkit-capability-catalog.php:1808
+#: includes/class-blt-toolkit-capability-catalog.php:685
+#: includes/class-blt-toolkit-capability-catalog.php:709
+#: includes/class-blt-toolkit-capability-catalog.php:1809
 #: includes/class-blt-toolkit-jobs.php:908
 #: includes/class-blt-toolkit-jobs.php:916
 #: includes/class-blt-toolkit-jobs.php:920
-#: includes/class-blt-toolkit-plugin.php:521
+#: includes/class-blt-toolkit-plugin.php:526
 #: includes/class-blt-toolkit-simple-controls.php:147
 #: includes/class-blt-toolkit-site-health.php:540
 #: includes/class-blt-toolkit-user-roles.php:1971
@@ -629,7 +629,7 @@ msgstr ""
 #: admin/views/roles-sidebar.php:26
 #: admin/views/settings-roles.php:40
 #: admin/views/tools-transfer-preview.php:153
-#: includes/class-blt-toolkit-plugin.php:318
+#: includes/class-blt-toolkit-plugin.php:323
 msgid "Roles"
 msgstr ""
 
@@ -965,7 +965,7 @@ msgstr ""
 
 #: admin/class-blt-toolkit-admin-role-lifecycle.php:202
 #: admin/views/roles-lifecycle-delete.php:146
-#: includes/class-blt-toolkit-simple-controls.php:1016
+#: includes/class-blt-toolkit-simple-controls.php:1031
 msgid "Delete roles"
 msgstr ""
 
@@ -1162,7 +1162,7 @@ msgstr ""
 
 #: admin/class-blt-toolkit-admin-roles.php:1084
 #: admin/views/usernames-plan.php:26
-#: includes/class-blt-toolkit-capability-catalog.php:1802
+#: includes/class-blt-toolkit-capability-catalog.php:1803
 msgid "All"
 msgstr ""
 
@@ -1265,7 +1265,7 @@ msgstr ""
 
 #. translators: %s: plural taxonomy name, such as Event Categories.
 #: admin/class-blt-toolkit-admin-roles.php:1733
-#: includes/class-blt-toolkit-capability-catalog.php:1305
+#: includes/class-blt-toolkit-capability-catalog.php:1306
 msgid "Manage %s"
 msgstr ""
 
@@ -1548,12 +1548,12 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: admin/class-blt-toolkit-admin-roles.php:4103
-#: includes/class-blt-toolkit-simple-controls.php:906
+#: includes/class-blt-toolkit-simple-controls.php:921
 msgid "Plugins run code on the server, so this can be used to take over the whole site."
 msgstr ""
 
 #: admin/class-blt-toolkit-admin-roles.php:4104
-#: includes/class-blt-toolkit-simple-controls.php:903
+#: includes/class-blt-toolkit-simple-controls.php:918
 msgid "Themes run code on the server, so this can be used to take over the whole site."
 msgstr ""
 
@@ -1767,7 +1767,7 @@ msgid "Nothing to save: no control was changed."
 msgstr ""
 
 #: admin/class-blt-toolkit-admin-settings.php:107
-#: includes/class-blt-toolkit-capability-catalog.php:1727
+#: includes/class-blt-toolkit-capability-catalog.php:1728
 msgid "General"
 msgstr ""
 
@@ -1778,7 +1778,7 @@ msgstr ""
 
 #: admin/class-blt-toolkit-admin-settings.php:109
 #: admin/class-blt-toolkit-admin.php:172
-#: includes/class-blt-toolkit-plugin.php:314
+#: includes/class-blt-toolkit-plugin.php:319
 msgid "Usernames"
 msgstr ""
 
@@ -1817,7 +1817,7 @@ msgstr ""
 
 #: admin/class-blt-toolkit-admin-settings.php:740
 #: includes/class-blt-toolkit-capability-catalog.php:424
-#: includes/class-blt-toolkit-simple-controls.php:915
+#: includes/class-blt-toolkit-simple-controls.php:930
 msgid "See the list of users"
 msgstr ""
 
@@ -2523,13 +2523,13 @@ msgid "Decide later"
 msgstr ""
 
 #: admin/views/isolation-isolate.php:35
-#: includes/class-blt-toolkit-capability-catalog.php:1730
+#: includes/class-blt-toolkit-capability-catalog.php:1731
 #: includes/class-blt-toolkit-isolation.php:1205
 msgid "Pages"
 msgstr ""
 
 #: admin/views/isolation-isolate.php:35
-#: includes/class-blt-toolkit-capability-catalog.php:1729
+#: includes/class-blt-toolkit-capability-catalog.php:1730
 #: includes/class-blt-toolkit-isolation.php:1205
 msgid "Posts"
 msgstr ""
@@ -2977,8 +2977,8 @@ msgid "Delete a capability"
 msgstr ""
 
 #: admin/views/roles-delete-cap.php:35
-#: includes/class-blt-toolkit-capability-catalog.php:894
-#: includes/class-blt-toolkit-capability-catalog.php:1809
+#: includes/class-blt-toolkit-capability-catalog.php:895
+#: includes/class-blt-toolkit-capability-catalog.php:1810
 msgid "Orphaned"
 msgstr ""
 
@@ -3712,7 +3712,7 @@ msgid "Test as…"
 msgstr ""
 
 #: admin/views/roles-test-as.php:39
-#: includes/class-blt-toolkit-plugin.php:310
+#: includes/class-blt-toolkit-plugin.php:315
 msgid "Switch"
 msgstr ""
 
@@ -5873,7 +5873,7 @@ msgid "Change site settings"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:373
-#: includes/class-blt-toolkit-simple-controls.php:899
+#: includes/class-blt-toolkit-simple-controls.php:914
 msgid "Moderate comments"
 msgstr ""
 
@@ -5886,17 +5886,17 @@ msgid "The Links screen is hidden unless a plugin turns it back on."
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:375
-#: includes/class-blt-toolkit-simple-controls.php:910
+#: includes/class-blt-toolkit-simple-controls.php:925
 msgid "Import content"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:376
-#: includes/class-blt-toolkit-simple-controls.php:911
+#: includes/class-blt-toolkit-simple-controls.php:926
 msgid "Export content"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:377
-#: includes/class-blt-toolkit-simple-controls.php:913
+#: includes/class-blt-toolkit-simple-controls.php:928
 msgid "Publish unfiltered HTML (scripts)"
 msgstr ""
 
@@ -5905,12 +5905,12 @@ msgid "Customize the dashboard"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:379
-#: includes/class-blt-toolkit-simple-controls.php:909
+#: includes/class-blt-toolkit-simple-controls.php:924
 msgid "Update WordPress"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:380
-#: includes/class-blt-toolkit-simple-controls.php:912
+#: includes/class-blt-toolkit-simple-controls.php:927
 msgid "View Site Health"
 msgstr ""
 
@@ -5923,12 +5923,12 @@ msgid "WordPress also gives this to anyone who can install or update plugins or 
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:383
-#: includes/class-blt-toolkit-simple-controls.php:902
+#: includes/class-blt-toolkit-simple-controls.php:917
 msgid "Change the active theme"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:384
-#: includes/class-blt-toolkit-simple-controls.php:901
+#: includes/class-blt-toolkit-simple-controls.php:916
 msgid "Customize menus, widgets and the site editor"
 msgstr ""
 
@@ -5945,7 +5945,7 @@ msgid "Delete themes"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:388
-#: includes/class-blt-toolkit-simple-controls.php:904
+#: includes/class-blt-toolkit-simple-controls.php:919
 msgid "Edit theme files"
 msgstr ""
 
@@ -5998,7 +5998,7 @@ msgid "Delete private posts"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:401
-#: includes/class-blt-toolkit-simple-controls.php:900
+#: includes/class-blt-toolkit-simple-controls.php:915
 msgid "Manage categories and tags"
 msgstr ""
 
@@ -6048,7 +6048,7 @@ msgid "Upload files"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:415
-#: includes/class-blt-toolkit-simple-controls.php:914
+#: includes/class-blt-toolkit-simple-controls.php:929
 msgid "Upload any file type"
 msgstr ""
 
@@ -6057,7 +6057,7 @@ msgid "Works only when wp-config.php also defines ALLOW_UNFILTERED_UPLOADS."
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:417
-#: includes/class-blt-toolkit-simple-controls.php:905
+#: includes/class-blt-toolkit-simple-controls.php:920
 msgid "Activate and deactivate plugins"
 msgstr ""
 
@@ -6074,7 +6074,7 @@ msgid "Delete plugins"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:421
-#: includes/class-blt-toolkit-simple-controls.php:907
+#: includes/class-blt-toolkit-simple-controls.php:922
 msgid "Edit plugin files"
 msgstr ""
 
@@ -6087,17 +6087,17 @@ msgid "WordPress also gives this to anyone who can activate plugins."
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:425
-#: includes/class-blt-toolkit-simple-controls.php:916
+#: includes/class-blt-toolkit-simple-controls.php:931
 msgid "Add users"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:426
-#: includes/class-blt-toolkit-simple-controls.php:920
+#: includes/class-blt-toolkit-simple-controls.php:935
 msgid "Edit users"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:427
-#: includes/class-blt-toolkit-simple-controls.php:935
+#: includes/class-blt-toolkit-simple-controls.php:950
 msgid "Delete users"
 msgstr ""
 
@@ -6106,7 +6106,7 @@ msgid "Remove users from the site"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:429
-#: includes/class-blt-toolkit-simple-controls.php:950
+#: includes/class-blt-toolkit-simple-controls.php:965
 msgid "Change users' roles"
 msgstr ""
 
@@ -6160,17 +6160,17 @@ msgid "User level %d (deprecated)"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:551
-#: includes/class-blt-toolkit-simple-controls.php:965
+#: includes/class-blt-toolkit-simple-controls.php:980
 msgid "Switch to other users"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:552
-#: includes/class-blt-toolkit-simple-controls.php:979
+#: includes/class-blt-toolkit-simple-controls.php:994
 msgid "Change other users' usernames"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:553
-#: includes/class-blt-toolkit-simple-controls.php:981
+#: includes/class-blt-toolkit-simple-controls.php:996
 msgid "Change their own username"
 msgstr ""
 
@@ -6183,7 +6183,7 @@ msgid "Edit capabilities (Advanced view and per-user)"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:556
-#: includes/class-blt-toolkit-simple-controls.php:1001
+#: includes/class-blt-toolkit-simple-controls.php:1016
 msgid "Create roles"
 msgstr ""
 
@@ -6192,7 +6192,7 @@ msgid "Delete and merge roles"
 msgstr ""
 
 #: includes/class-blt-toolkit-capability-catalog.php:558
-#: includes/class-blt-toolkit-simple-controls.php:1028
+#: includes/class-blt-toolkit-simple-controls.php:1043
 msgid "Reset, restore and import roles"
 msgstr ""
 
@@ -6200,189 +6200,193 @@ msgstr ""
 msgid "View and export BLT Toolkit activity"
 msgstr ""
 
+#: includes/class-blt-toolkit-capability-catalog.php:560
+msgid "Edit the details of any media item"
+msgstr ""
+
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:706
+#: includes/class-blt-toolkit-capability-catalog.php:707
 msgid "View %s in the dashboard without changing them (enforced by BLT Toolkit)"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:728
-#: includes/class-blt-toolkit-capability-catalog.php:753
-#: includes/class-blt-toolkit-capability-catalog.php:1803
+#: includes/class-blt-toolkit-capability-catalog.php:729
+#: includes/class-blt-toolkit-capability-catalog.php:754
+#: includes/class-blt-toolkit-capability-catalog.php:1804
 msgid "Core"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:901
+#: includes/class-blt-toolkit-capability-catalog.php:902
 msgid "WordPress checks this name for one item at a time, so stored on a role or user it does nothing."
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1243
+#: includes/class-blt-toolkit-capability-catalog.php:1244
 msgid "Create and edit their own %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1246
+#: includes/class-blt-toolkit-capability-catalog.php:1247
 msgid "Edit others' %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1249
+#: includes/class-blt-toolkit-capability-catalog.php:1250
 msgid "Edit published %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1252
+#: includes/class-blt-toolkit-capability-catalog.php:1253
 msgid "Edit private %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1255
+#: includes/class-blt-toolkit-capability-catalog.php:1256
 msgid "Publish %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1258
+#: includes/class-blt-toolkit-capability-catalog.php:1259
 msgid "Read private %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1261
+#: includes/class-blt-toolkit-capability-catalog.php:1262
 msgid "Delete their own %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1264
+#: includes/class-blt-toolkit-capability-catalog.php:1265
 msgid "Delete others' %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1267
+#: includes/class-blt-toolkit-capability-catalog.php:1268
 msgid "Delete published %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1270
+#: includes/class-blt-toolkit-capability-catalog.php:1271
 msgid "Delete private %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1273
+#: includes/class-blt-toolkit-capability-catalog.php:1274
 msgid "Create %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1276
+#: includes/class-blt-toolkit-capability-catalog.php:1277
 msgid "Read %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1279
+#: includes/class-blt-toolkit-capability-catalog.php:1280
 msgid "Edit any one of the %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1282
+#: includes/class-blt-toolkit-capability-catalog.php:1283
 msgid "Read any one of the %s"
 msgstr ""
 
 #. translators: %s: plural content type name, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:1285
+#: includes/class-blt-toolkit-capability-catalog.php:1286
 msgid "Delete any one of the %s"
 msgstr ""
 
 #. translators: %s: plural taxonomy name, such as Event Categories.
-#: includes/class-blt-toolkit-capability-catalog.php:1308
+#: includes/class-blt-toolkit-capability-catalog.php:1309
 msgid "Edit %s"
 msgstr ""
 
 #. translators: %s: plural taxonomy name, such as Event Categories.
-#: includes/class-blt-toolkit-capability-catalog.php:1311
+#: includes/class-blt-toolkit-capability-catalog.php:1312
 msgid "Delete %s"
 msgstr ""
 
 #. translators: %s: plural taxonomy name, such as Event Categories.
-#: includes/class-blt-toolkit-capability-catalog.php:1314
+#: includes/class-blt-toolkit-capability-catalog.php:1315
 msgid "Assign %s"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1360
+#: includes/class-blt-toolkit-capability-catalog.php:1361
 msgid "Enter a name."
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1362
+#: includes/class-blt-toolkit-capability-catalog.php:1363
 msgid "Use only lowercase letters, digits, underscores and hyphens."
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1364
+#: includes/class-blt-toolkit-capability-catalog.php:1365
 msgid "Include at least one letter."
 msgstr ""
 
 #. translators: %d: maximum number of characters.
-#: includes/class-blt-toolkit-capability-catalog.php:1367
+#: includes/class-blt-toolkit-capability-catalog.php:1368
 msgid "Use at most %d characters."
 msgstr ""
 
 #. translators: 1: plural content type name, such as Posts, 2: comma-separated names of the other types that share its permissions.
-#: includes/class-blt-toolkit-capability-catalog.php:1527
+#: includes/class-blt-toolkit-capability-catalog.php:1528
 msgid "%1$s (also used by: %2$s)"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1728
+#: includes/class-blt-toolkit-capability-catalog.php:1729
 #: includes/class-blt-toolkit-simple-controls.php:131
 msgid "Appearance"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1731
+#: includes/class-blt-toolkit-capability-catalog.php:1732
 msgid "Media"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1732
+#: includes/class-blt-toolkit-capability-catalog.php:1733
 #: includes/class-blt-toolkit-simple-controls.php:135
 msgid "Plugins"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1733
+#: includes/class-blt-toolkit-capability-catalog.php:1734
 msgid "Users"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1734
+#: includes/class-blt-toolkit-capability-catalog.php:1735
 msgid "Network (multisite only)"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1735
+#: includes/class-blt-toolkit-capability-catalog.php:1736
 msgid "Deprecated"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1804
+#: includes/class-blt-toolkit-capability-catalog.php:1805
 msgid "Content types"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1805
+#: includes/class-blt-toolkit-capability-catalog.php:1806
 msgid "Taxonomies"
 msgstr ""
 
-#: includes/class-blt-toolkit-capability-catalog.php:1807
+#: includes/class-blt-toolkit-capability-catalog.php:1808
 msgid "Plugins (detected)"
 msgstr ""
 
 #. translators: %s: content type name or key, such as Events.
-#: includes/class-blt-toolkit-capability-catalog.php:2098
+#: includes/class-blt-toolkit-capability-catalog.php:2099
 msgid "%s: separate permissions not in effect"
 msgstr ""
 
-#: includes/class-blt-toolkit-caps.php:132
+#: includes/class-blt-toolkit-caps.php:133
 #: includes/class-blt-toolkit-sync.php:336
 msgid "There is no Administrator role."
 msgstr ""
 
 #. translators: %s: number of capabilities.
-#: includes/class-blt-toolkit-caps.php:178
+#: includes/class-blt-toolkit-caps.php:179
 msgid "Gave the Administrator role %s BLT Toolkit capability it did not have."
 msgid_plural "Gave the Administrator role %s BLT Toolkit capabilities it did not have."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-blt-toolkit-caps.php:197
+#: includes/class-blt-toolkit-caps.php:198
 #: includes/class-blt-toolkit-role-store.php:342
 msgid "A copy of the roles could not be saved first, so no role was changed."
 msgstr ""
@@ -7141,31 +7145,31 @@ msgid_plural "Removed %1$s activity log entries older than %2$s."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-blt-toolkit-plugin.php:311
+#: includes/class-blt-toolkit-plugin.php:316
 msgid "Switch to another user's account and back."
 msgstr ""
 
-#: includes/class-blt-toolkit-plugin.php:315
+#: includes/class-blt-toolkit-plugin.php:320
 msgid "Change a user's username, with old author links redirected."
 msgstr ""
 
-#: includes/class-blt-toolkit-plugin.php:319
+#: includes/class-blt-toolkit-plugin.php:324
 msgid "Create and edit roles and capabilities in a Simple or Advanced view."
 msgstr ""
 
-#: includes/class-blt-toolkit-plugin.php:491
+#: includes/class-blt-toolkit-plugin.php:496
 msgid "BLT Toolkit supports single-site installs only in this version, so it cannot be activated on a multisite network, either for the whole network or for one site."
 msgstr ""
 
-#: includes/class-blt-toolkit-plugin.php:495
+#: includes/class-blt-toolkit-plugin.php:500
 msgid "BLT Toolkit could not create its database tables, so it was not activated and your roles were not changed. Check that the database user may create tables, then activate it again."
 msgstr ""
 
-#: includes/class-blt-toolkit-plugin.php:501
+#: includes/class-blt-toolkit-plugin.php:506
 msgid "BLT Toolkit could not save a copy of your roles before changing them, so it was not activated and your roles were not changed. Activate it again; if this keeps happening, the PHP error log says why."
 msgstr ""
 
-#: includes/class-blt-toolkit-plugin.php:583
+#: includes/class-blt-toolkit-plugin.php:588
 msgid "BLT Toolkit supports single-site installs only in this version, so it is not running on this network. Deactivate it from the Plugins screen."
 msgstr ""
 
@@ -7959,7 +7963,7 @@ msgid "Who may change roles, and see BLT Toolkit's activity."
 msgstr ""
 
 #: includes/class-blt-toolkit-simple-controls.php:151
-#: includes/class-blt-toolkit-simple-controls.php:1412
+#: includes/class-blt-toolkit-simple-controls.php:1427
 msgid "Other plugin permissions"
 msgstr ""
 
@@ -8085,156 +8089,168 @@ msgstr ""
 msgid "Add images and other files to the Media Library."
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:899
-msgid "Approve, edit, mark as spam and delete everyone's comments."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:900
-msgid "Add, rename and delete categories and tags, for Posts and every content type that uses the same ones."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:901
-msgid "Change menus, widgets, the Customizer and the site editor's templates and styles."
-msgstr ""
-
 #: includes/class-blt-toolkit-simple-controls.php:902
-msgid "Switch to another installed theme."
+msgid "Edit any media details"
 msgstr ""
 
 #: includes/class-blt-toolkit-simple-controls.php:903
-msgid "Install, update or delete themes"
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:904
-msgid "Change a theme's code in the dashboard's file editor."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:905
-msgid "Turn plugins on and off, including security plugins and BLT Toolkit itself."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:906
-msgid "Install, update or delete plugins"
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:907
-msgid "Change a plugin's code in the dashboard's file editor."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:908
-msgid "Change every site setting, including the site address, who may register and the role new users get."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:908
-msgid "Change settings"
+msgid "Change the alt text, title, caption and description of any file in the Media Library, including other people's uploads. Does not allow deleting media or editing Posts. Needs \"Upload files\"."
 msgstr ""
 
 #: includes/class-blt-toolkit-simple-controls.php:909
-msgid "Install WordPress updates."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:910
-msgid "Use the importers on Tools > Import."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:911
-msgid "Download the site's content from Tools > Export."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:912
-msgid "See the Site Health screen and its report."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:913
-msgid "Publish scripts that run in the browser of everyone who views the content, administrators included."
+msgid "Editing media details needs \"Upload files\", which opens the Media Library."
 msgstr ""
 
 #: includes/class-blt-toolkit-simple-controls.php:914
-msgid "Upload any type of file, including files the server may run. Works only when wp-config.php also defines ALLOW_UNFILTERED_UPLOADS."
+msgid "Approve, edit, mark as spam and delete everyone's comments."
 msgstr ""
 
 #: includes/class-blt-toolkit-simple-controls.php:915
-msgid "Open the Users screen and see who has an account."
+msgid "Add, rename and delete categories and tags, for Posts and every content type that uses the same ones."
 msgstr ""
 
 #: includes/class-blt-toolkit-simple-controls.php:916
-msgid "Create new user accounts."
+msgid "Change menus, widgets, the Customizer and the site editor's templates and styles."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:917
+msgid "Switch to another installed theme."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:918
+msgid "Install, update or delete themes"
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:919
+msgid "Change a theme's code in the dashboard's file editor."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:920
+msgid "Turn plugins on and off, including security plugins and BLT Toolkit itself."
 msgstr ""
 
 #: includes/class-blt-toolkit-simple-controls.php:921
-msgid "Change other people's profiles, email addresses and passwords. BLT Toolkit still stops anyone acting on someone more powerful than themselves."
+msgid "Install, update or delete plugins"
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:922
+msgid "Change a plugin's code in the dashboard's file editor."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:923
+msgid "Change every site setting, including the site address, who may register and the role new users get."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:923
+msgid "Change settings"
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:924
+msgid "Install WordPress updates."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:925
+msgid "Use the importers on Tools > Import."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:926
+msgid "Download the site's content from Tools > Export."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:927
+msgid "See the Site Health screen and its report."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:928
+msgid "Publish scripts that run in the browser of everyone who views the content, administrators included."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:929
+msgid "Upload any type of file, including files the server may run. Works only when wp-config.php also defines ALLOW_UNFILTERED_UPLOADS."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:930
+msgid "Open the Users screen and see who has an account."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:931
+msgid "Create new user accounts."
 msgstr ""
 
 #: includes/class-blt-toolkit-simple-controls.php:936
-msgid "Delete user accounts, and remove people from the site."
+msgid "Change other people's profiles, email addresses and passwords. BLT Toolkit still stops anyone acting on someone more powerful than themselves."
 msgstr ""
 
 #: includes/class-blt-toolkit-simple-controls.php:951
-msgid "Give people roles, up to the most powerful role this role may give."
+msgid "Delete user accounts, and remove people from the site."
 msgstr ""
 
 #: includes/class-blt-toolkit-simple-controls.php:966
-msgid "Sign in as other users without their password, and switch back. Never into someone more powerful."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:973
-msgid "Switching starts from the Users screen, which needs \"See the list of users\"."
-msgstr ""
-
-#: includes/class-blt-toolkit-simple-controls.php:979
-msgid "Rename other people's accounts, which signs them out."
+msgid "Give people roles, up to the most powerful role this role may give."
 msgstr ""
 
 #: includes/class-blt-toolkit-simple-controls.php:981
+msgid "Sign in as other users without their password, and switch back. Never into someone more powerful."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:988
+msgid "Switching starts from the Users screen, which needs \"See the list of users\"."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:994
+msgid "Rename other people's accounts, which signs them out."
+msgstr ""
+
+#: includes/class-blt-toolkit-simple-controls.php:996
 msgid "Change their own username on their profile or with the username form, within the rules in Settings > Usernames."
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:982
+#: includes/class-blt-toolkit-simple-controls.php:997
 msgid "Edit roles (Simple)"
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:982
+#: includes/class-blt-toolkit-simple-controls.php:997
 msgid "Open the Roles screen and change roles in Simple view, never beyond their own permissions."
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:986
+#: includes/class-blt-toolkit-simple-controls.php:1001
 msgid "Edit capabilities (Advanced, per-user)"
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:987
+#: includes/class-blt-toolkit-simple-controls.php:1002
 msgid "Use Advanced view, add and delete capabilities, and change single users' capabilities."
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:1002
+#: includes/class-blt-toolkit-simple-controls.php:1017
 msgid "Add roles, from scratch or as a copy of a role no more powerful than their own."
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:1017
+#: includes/class-blt-toolkit-simple-controls.php:1032
 msgid "Delete and merge roles, moving their users to other roles."
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:1028
+#: includes/class-blt-toolkit-simple-controls.php:1043
 msgid "Use Tools to reset roles, restore snapshots and import roles."
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:1029
+#: includes/class-blt-toolkit-simple-controls.php:1044
 msgid "See and export BLT Toolkit's activity log."
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:1029
+#: includes/class-blt-toolkit-simple-controls.php:1044
 msgid "View Toolkit activity"
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:1059
+#: includes/class-blt-toolkit-simple-controls.php:1074
 msgid "That part of BLT Toolkit is turned off on this site, so this has no effect until it is turned on."
 msgstr ""
 
-#: includes/class-blt-toolkit-simple-controls.php:1356
+#: includes/class-blt-toolkit-simple-controls.php:1371
 msgid "Without this, people with this role cannot reach the dashboard to use the permissions below."
 msgstr ""
 
 #. translators: 1: control name, 2: other control name, 3: capability name.
-#: includes/class-blt-toolkit-simple-controls.php:1543
+#: includes/class-blt-toolkit-simple-controls.php:1558
 msgid "\"%1$s\" and \"%2$s\" share a capability (%3$s), and your changes set it both ways. Change one of them, save, then the other."
 msgstr ""
 

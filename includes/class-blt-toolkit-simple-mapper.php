@@ -254,6 +254,7 @@ class BLT_Toolkit_Simple_Mapper {
 		'blt_delete_roles',
 		'blt_reset_roles',
 		'blt_view_toolkit_log',
+		'blt_edit_media',
 	);
 
 	/**

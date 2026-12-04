@@ -52,6 +52,7 @@ class BLT_Toolkit_Caps {
 			'blt_delete_roles'        => self::CRITICAL,
 			'blt_reset_roles'         => self::CRITICAL,
 			'blt_view_toolkit_log'    => self::ELEVATED,
+			'blt_edit_media'          => self::ELEVATED,
 		);
 	}
 

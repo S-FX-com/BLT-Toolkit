@@ -22,7 +22,7 @@ class Test_Caps extends TestCase {
 	}
 
 	/**
-	 * The nine capabilities of SPEC 5.1 with their tiers.
+	 * The capabilities of SPEC 5.1, plus blt_edit_media, with their tiers.
 	 *
 	 * @return void
 	 */
@@ -38,6 +38,7 @@ class Test_Caps extends TestCase {
 				'blt_delete_roles'        => 'critical',
 				'blt_reset_roles'         => 'critical',
 				'blt_view_toolkit_log'    => 'elevated',
+				'blt_edit_media'          => 'elevated',
 			),
 			BLT_Toolkit_Caps::own()
 		);
