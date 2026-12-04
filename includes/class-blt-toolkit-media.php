@@ -77,8 +77,10 @@ class BLT_Toolkit_Media {
 	/**
 	 * `map_meta_cap` for `edit_post` on an attachment.
 	 *
-	 * Also covers `edit_post_meta` (the alt text is post meta), because
-	 * core maps that through `edit_post`.
+	 * It does not touch `edit_post_meta`: core refuses that for the alt text's
+	 * protected key (`_wp_attachment_image_alt`) even for administrators.
+	 * The Media modal and the REST API check `edit_post` and then write the
+	 * meta directly, so this mapping is what lets the alt text save.
 	 *
 	 * @param string[] $caps    Primitive capabilities core mapped to.
 	 * @param string   $cap     Meta capability being checked.
