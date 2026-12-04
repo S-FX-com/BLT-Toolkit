@@ -896,6 +896,21 @@ class BLT_Toolkit_Simple_Controls {
 		// Section, ID, label, help, capabilities, extra keys.
 		$rows = array(
 			array( 'media', 'upload_files', __( 'Upload files', 'blt-toolkit' ), __( 'Add images and other files to the Media Library.', 'blt-toolkit' ), array( 'upload_files' ) ),
+			array(
+				'media',
+				'blt_edit_media',
+				__( 'Edit any media details', 'blt-toolkit' ),
+				__( 'Change the alt text, title, caption and description of any file in the Media Library, including other people\'s uploads. Does not allow deleting media or editing Posts. Needs "Upload files".', 'blt-toolkit' ),
+				array( 'blt_edit_media' ),
+				array(
+					'depends' => array(
+						array(
+							'control' => 'upload_files',
+							'text'    => __( 'Editing media details needs "Upload files", which opens the Media Library.', 'blt-toolkit' ),
+						),
+					),
+				),
+			),
 			array( 'media', 'moderate_comments', __( 'Moderate comments', 'blt-toolkit' ), __( 'Approve, edit, mark as spam and delete everyone\'s comments.', 'blt-toolkit' ), array( 'moderate_comments' ) ),
 			array( 'media', 'manage_categories', __( 'Manage categories and tags', 'blt-toolkit' ), __( 'Add, rename and delete categories and tags, for Posts and every content type that uses the same ones.', 'blt-toolkit' ), array( 'manage_categories' ) ),
 			array( 'appearance', 'edit_theme_options', __( 'Customize menus, widgets and the site editor', 'blt-toolkit' ), __( 'Change menus, widgets, the Customizer and the site editor\'s templates and styles.', 'blt-toolkit' ), array( 'edit_theme_options' ) ),
